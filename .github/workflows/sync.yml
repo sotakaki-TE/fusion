@@ -16,7 +16,7 @@ jobs:
       - name: Pull upstream docs
         run: |
           git clone --depth 1 https://github.com/matsuo-koya/mugen-fusion-kikan.git /tmp/src
-          rsync -a --delete --exclude='.git' --exclude='.github' --exclude='README.md' /tmp/src/docs/ ./
+          rsync -a --delete --exclude='.git' --exclude='.github' --exclude='CNAME' --exclude='README.md' /tmp/src/docs/ ./
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
